@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be You: Clear Choices, True Voice | VIT-AP Awareness Campaign</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Color Palette */
+        :root {
+            --color-primary: #10b981; /* Emerald Green */
+            --color-secondary: #0ea5e9; /* Sky Blue */
+            --color-tertiary: #6366f1; /* Indigo */
+            --color-neutral-50: #f9fafb;
+            --color-neutral-100: #f3f4f6;
+            --color-neutral-600: #4b5563;
+            --color-neutral-900: #111827;
+        }
+
+        .bg-gradient-primary {
+            background: linear-gradient(135deg, #10b981 0%, #0ea5e9 100%);
+        }
+
+        .bg-gradient-soft {
+            background: linear-gradient(135deg, #ecfdf5 0%, #e0f2fe 100%);
+        }
+
+        nav {
+            backdrop-filter: blur(10px);
+            background-color: rgba(255, 255, 255, 0.7);
+        }
+
+        .nav-sticky {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-primary {
+            background-color: var(--color-primary);
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #059669;
+            box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.3);
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #f0fdf4 0%, #f0f9ff 100%);
+        }
+
+        .quote-block {
+            border-left: 4px solid var(--color-primary);
+        }
+
+        .helpline-card {
+            background: #f0fdf4;
+            border: 2px solid var(--color-primary);
+        }
+    </style>
+</head>
+<body class="bg-white text-neutral-900">
+
+    <!-- Navigation -->
+    <nav class="nav-sticky">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-gradient-primary rounded-full flex items-center justify-center text-white font-bold text-sm">BE</div>
+                    <h1 class="text-xl sm:text-2xl font-bold text-neutral-900">Be You</h1>
+                </div>
+                <button id="menu-btn" class="md:hidden text-neutral-600 hover:text-neutral-900 transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+                <ul id="nav-menu" class="hidden md:flex space-x-6 text-neutral-600 font-medium">
+                    <li><a href="#home" class="hover:text-neutral-900 transition">Home</a></li>
+                    <li><a href="#topics" class="hover:text-neutral-900 transition">The Topics</a></li>
+                    <li><a href="#help" class="hover:text-neutral-900 transition">Get Help</a></li>
+                    <li><a href="#about" class="hover:text-neutral-900 transition">About</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section py-20 sm:py-32">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+            <div class="text-center">
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-neutral-900 mb-6 leading-tight">
+                    Clear Choices, <span class="bg-gradient-primary bg-clip-text text-transparent">True Voice</span>.
+                </h2>
+                <p class="text-lg sm:text-xl text-neutral-600 mb-8 max-w-2xl mx-auto leading-relaxed">
+                    An awareness campaign for Indian university students on making healthy decisions about alcohol, smoking, vaping, and peer pressure.
+                </p>
+                <a href="#topics" class="inline-block btn-primary px-8 py-3 rounded-lg font-semibold hover:shadow-lg transition">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Topics Section -->
+    <section id="topics" class="py-20 sm:py-32 bg-neutral-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-neutral-900 mb-4">Know the Facts. Make Your Choice.</h2>
+                <p class="text-neutral-600 text-lg">Understanding the risks and supporting each other</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1: Alcohol -->
+                <div class="card-hover bg-white rounded-xl p-8 shadow-sm border border-neutral-100">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M9 2H7v2H5v2h2v4H4v2h3v8a2 2 0 002 2h2a2 2 0 002-2v-8h3v-2h-3V6h2V4h-2V2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-neutral-900 mb-4">Rethinking the 'Drink'</h3>
+                    <p class="text-neutral-600 leading-relaxed mb-4">
+                        College drinking culture often normalizes alcohol consumption. However, excessive drinking damages brain development in young adults, increases risk of binge drinking, and leads to serious long-term health effects like liver damage, addiction, and impaired cognitive function. Your future self will thank you for making smart choices today.
+                    </p>
+                    <p class="text-sm text-neutral-500 italic">Remember: It's okay to say no. Your health comes first.</p>
+                </div>
+
+                <!-- Card 2: Smoking & Vaping -->
+                <div class="card-hover bg-white rounded-xl p-8 shadow-sm border border-neutral-100">
+                    <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-emerald-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2c-5.33 4-8 6.82-8 9 0 2.22 1.21 4.16 3 5.2V18c0 .55.45 1 1 1h2v2h2v-2h2c.55 0 1-.45 1-1v-1.8c1.79-1.04 3-2.98 3-5.2 0-2.18-2.67-5-8-9zm0 6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-neutral-900 mb-4">Beyond the 'Smoke'</h3>
+                    <p class="text-neutral-600 leading-relaxed mb-4">
+                        Nicotine addiction from smoking and vaping is real. Cigarettes and vapes damage lungs and increase cancer risk. Vape products contain harmful chemicals not regulated like traditional drugs. Beyond health, consider the financial cost—it adds up quickly. Break free from nicotine dependence and invest in your wellbeing.
+                    </p>
+                    <p class="text-sm text-neutral-500 italic">Your lungs are precious. Protect them.</p>
+                </div>
+
+                <!-- Card 3: Peer Pressure -->
+                <div class="card-hover bg-white rounded-xl p-8 shadow-sm border border-neutral-100">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-indigo-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-neutral-900 mb-4">Finding Your 'Voice'</h3>
+                    <p class="text-neutral-600 leading-relaxed mb-4">
+                        Peer pressure isn't always obvious. It can be subtle—a comment, a gesture, or simply being in the wrong crowd. Your voice matters. Setting boundaries shows strength, not weakness. Surround yourself with people who respect your choices. True friends support what's best for you, not what's trending.
+                    </p>
+                    <p class="text-sm text-neutral-500 italic">You belong with people who uplift you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Handle Peer Pressure -->
+    <section class="py-20 sm:py-32 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-neutral-900 mb-4">How to Handle the Pressure</h2>
+                <p class="text-neutral-600 text-lg">Practical strategies to stay true to yourself</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Tip 1 -->
+                <div class="bg-gradient-soft rounded-xl p-8 border border-emerald-200">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-10 h-10 bg-emerald-500 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0">1</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-neutral-900 mb-2">Have a "No" Plan</h3>
+                            <p class="text-neutral-600">Prepare your response in advance. A simple "No, thanks, I'm good" is powerful and doesn't require explanation. Practice saying it with confidence.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tip 2 -->
+                <div class="bg-gradient-soft rounded-xl p-8 border border-blue-200">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0">2</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-neutral-900 mb-2">Suggest an Alternative</h3>
+                            <p class="text-neutral-600">Redirect the situation. Offer to grab coffee, go for a walk, watch a movie, or try something fun together. Most people are happy with a good alternative.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tip 3 -->
+                <div class="bg-gradient-soft rounded-xl p-8 border border-indigo-200">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-10 h-10 bg-indigo-500 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0">3</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-neutral-900 mb-2">Find Your People</h3>
+                            <p class="text-neutral-600">Spend time with friends who support your choices. Surrounding yourself with like-minded, supportive people makes resisting pressure infinitely easier.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tip 4 -->
+                <div class="bg-gradient-soft rounded-xl p-8 border border-green-200">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0">4</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-neutral-900 mb-2">Use a Credible Excuse</h3>
+                            <p class="text-neutral-600">"I have an early class," "I have an assignment due," or "My parents are picking me up." A legitimate reason gives you an easy exit without judgment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Help Section -->
+    <section id="help" class="py-20 sm:py-32 bg-neutral-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-neutral-900 mb-4">You're Not Alone</h2>
+                <p class="text-neutral-600 text-lg">Support and Resources in India</p>
+            </div>
+
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-8 mb-12">
+                <p class="text-neutral-600 text-center">
+                    If you're struggling with substance abuse, addiction, or mental health challenges, help is available. These confidential helplines are free and accessible 24/7. Speaking to someone is the first step toward healing.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- Helpline 1 -->
+                <div class="helpline-card rounded-xl p-8 shadow-sm">
+                    <h3 class="text-xl font-bold text-neutral-900 mb-3">KIRAN Mental Health Helpline</h3>
+                    <p class="text-neutral-600 mb-4 text-sm">24/7 support for mental health, depression, and psychological distress.</p>
+                    <p class="text-2xl font-bold text-emerald-600">1800-599-0019</p>
+                    <p class="text-xs text-neutral-500 mt-2">Toll-free • Confidential • Free</p>
+                </div>
+
+                <!-- Helpline 2 -->
+                <div class="helpline-card rounded-xl p-8 shadow-sm">
+                    <h3 class="text-xl font-bold text-neutral-900 mb-3">National Tobacco QuitLine</h3>
+                    <p class="text-neutral-600 mb-4 text-sm">Expert counseling to help you quit smoking and vaping for good.</p>
+                    <p class="text-2xl font-bold text-emerald-600">1800-11-2356</p>
+                    <p class="text-xs text-neutral-500 mt-2">Toll-free • Expert Guidance • Free</p>
+                </div>
+
+                <!-- Helpline 3 -->
+                <div class="helpline-card rounded-xl p-8 shadow-sm">
+                    <h3 class="text-xl font-bold text-neutral-900 mb-3">Vandrevala Foundation</h3>
+                    <p class="text-neutral-600 mb-4 text-sm">Crisis support and emotional well-being for all mental health concerns.</p>
+                    <p class="text-2xl font-bold text-emerald-600">9999-666-555</p>
+                    <p class="text-xs text-neutral-500 mt-2">24/7 • Crisis Support • Free</p>
+                </div>
+            </div>
+
+            <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-8">
+                <h3 class="text-xl font-bold text-neutral-900 mb-2">Campus Support at VIT-AP</h3>
+                <p class="text-neutral-600">
+                    Your university has a dedicated <strong>Student Wellness Center</strong> with counselors, health professionals, and support resources. Reach out to them confidentially—they're here to help you succeed mentally and physically.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Quote -->
+    <section class="py-16 sm:py-24 bg-gradient-primary">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+            <div class="quote-block pl-8 py-8">
+                <p class="text-2xl sm:text-3xl font-semibold text-white leading-relaxed">
+                    "VIT-AP encourages all students to make choices that promote their health, well-being, and future success. You are valued, you are supported, and your decisions matter."
+                </p>
+                <p class="text-emerald-100 mt-4 text-lg">— VIT-AP Community</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 sm:py-32 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+            <div class="text-center">
+                <h2 class="text-3xl sm:text-4xl font-bold text-neutral-900 mb-8">About This Campaign</h2>
+                <div class="max-w-3xl mx-auto">
+                    <p class="text-lg text-neutral-600 leading-relaxed mb-6">
+                        <strong>"Be You: Clear Choices, True Voice"</strong> is a student-led awareness initiative created as part of the Ethics and Values Project at VIT-AP University.
+                    </p>
+                    <p class="text-lg text-neutral-600 leading-relaxed mb-6">
+                        Guided by <strong>Dr. Sajad Nabi Dar, Sr. Assistant Professor of Geography</strong>, this campaign aims to empower first and second-year students with factual information and practical strategies to navigate challenges like substance abuse and peer pressure.
+                    </p>
+                    <p class="text-lg text-neutral-600 leading-relaxed">
+                        We believe that making informed, healthy choices is a sign of strength and self-respect. This resource exists to support you and your peers in living authentically and responsibly.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-900 text-white py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+            <div class="text-center">
+                <p class="text-neutral-300 mb-2">
+                    © 2025 VIT-AP Students | Be You Campaign
+                </p>
+                <p class="text-neutral-400 text-sm">
+                    Guided by Dr. Sajad Nabi Dar, Sr. Assistant Professor of Geography
+                </p>
+                <p class="text-neutral-500 text-xs mt-4">
+                    For support: Contact your VIT-AP Student Wellness Center
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('hidden');
+        });
+
+        // Close menu when a link is clicked
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.add('hidden');
+            });
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    const element = document.querySelector(href);
+                    element.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
